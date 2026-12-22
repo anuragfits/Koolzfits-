@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111"><title>KoolzFits — Wear Your Vibe</title>
+<style>
+:root{--bg:#f5f3ef;--ink:#111;--muted:#777;--line:#dedbd5;--accent:#c8ff00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}
+.top{background:#111;color:#fff;text-align:center;padding:9px;font-size:11px;letter-spacing:2px}
+header{height:70px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:3}.logo{font-size:25px;font-weight:900;letter-spacing:-1.5px}nav{display:flex;gap:25px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.cart{background:transparent;border:1px solid #111;padding:10px 14px;font-size:11px}
+.hero{background:#171717;color:white;padding:75px 8vw;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;min-height:470px}.eyebrow,.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#9b9b9b}.eyebrow{color:var(--accent)}h1{font-size:clamp(55px,8vw,100px);line-height:.86;letter-spacing:-6px;margin:22px 0}.hero p{color:#bbb;line-height:1.7;max-width:380px}.cta{display:inline-block;background:var(--accent);padding:15px 20px;margin-top:15px;font-size:11px;font-weight:bold;letter-spacing:1px}.hero-art{height:300px;display:grid;place-items:center;font-size:clamp(45px,7vw,85px);font-weight:900;letter-spacing:-5px;text-align:center;transform:rotate(-8deg)}.hero-art small{display:block;color:var(--accent);font-size:11px;letter-spacing:6px;margin-top:12px}
+section{padding:65px 8vw}.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}h2{font-size:clamp(32px,5vw,52px);letter-spacing:-3px;margin:8px 0}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:#e8e5df}.art{height:280px;display:grid;place-items:center;position:relative}.art.black{background:#171717}.art.cream{background:#d9d5cd}.art.grey{background:#aaa}.tee{width:150px;height:180px;position:relative;filter:drop-shadow(0 12px 12px #0003)}.tee:before{content:"";position:absolute;inset:20px 8px 0;background:var(--shirt);clip-path:polygon(18% 0,35% 0,42% 7%,58% 7%,65% 0,82% 0,100% 18%,85% 34%,77% 25%,77% 100%,23% 100%,23% 25%,15% 34%,0 18%)}.print{position:absolute;z-index:1;top:85px;left:0;right:0;text-align:center;color:var(--print);font-weight:900;font-size:12px}.tag{position:absolute;top:13px;left:13px;background:var(--accent);font-size:9px;padding:7px;font-weight:bold}.details{padding:16px}.details h3{font-size:14px;margin:0 0 7px}.details p{font-size:11px;color:#777;margin:0}.price{display:flex;align-items:center;justify-content:space-between;margin-top:16px;font-weight:bold;font-size:13px}.add{background:#111;color:white;border:0;padding:11px;font-size:10px;text-transform:uppercase;letter-spacing:1px}.about{background:#e8e5df;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-card{background:#111;color:#fff;min-height:240px;display:grid;place-items:center;text-align:center;font-size:clamp(34px,5vw,60px);font-weight:900;letter-spacing:-3px}.about p{color:#666;line-height:1.8;font-size:14px}footer{background:#111;color:#fff;padding:35px 8vw;display:flex;justify-content:space-between;gap:20px;align-items:center}footer small{color:#aaa}
+.drawer{display:none;position:fixed;inset:0;background:#0008;z-index:8;justify-content:flex-end}.drawer.open{display:flex}.panel{background:var(--bg);width:min(440px,100%);height:100%;overflow:auto;padding:24px}.paneltop{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px}.close{border:0;background:none;font-size:25px}.cartline{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font-size:13px}.muted{color:#777;font-size:11px;line-height:1.6}.checkout{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}.checkout h3{font-size:16px}.field{display:block;margin:12px 0}.field span{display:block;font-size:11px;margin-bottom:6px;color:#555}.field input,.field select{width:100%;padding:12px;border:1px solid #ccc;background:white;border-radius:0}.pay{width:100%;border:0;background:#111;color:#fff;padding:15px;font-weight:bold;letter-spacing:1px;margin-top:12px}.pay:disabled{opacity:.5;cursor:not-allowed}.status{font-size:12px;margin-top:12px;line-height:1.5}.notice{background:#fff3cd;padding:12px;font-size:11px;line-height:1.5;margin-top:18px}
+@media(max-width:700px){header{padding:0 5vw;height:62px}nav{display:none}.hero{grid-template-columns:1fr;padding:55px 7vw 30px}.hero-art{height:170px}.products{grid-template-columns:1fr 1fr;gap:10px}section{padding:50px 6vw}.art{height:210px}.tee{transform:scale(.8)}.about{grid-template-columns:1fr}footer{align-items:start;flex-direction:column}.head{align-items:start;flex-direction:column;gap:8px}}@media(max-width:390px){.products{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">KOOLZFITS — WEAR YOUR VIBE</div>
+<header><a class="logo" href="#">KoolzFits.</a><nav><a href="#shop">Shop</a><a href="#about">Our vibe</a></nav><button class="cart" id="openCart">BAG (<span id="count">0</span>)</button></header>
+<main>
+<section class="hero"><div><div class="eyebrow">Streetwear / Everyday / You</div><h1>WEAR<br>YOUR<br>VIBE.</h1><p>Everyday essentials with a streetwear attitude. Find your fit, make it yours.</p><a class="cta" href="#shop">SHOP THE DROP ↗</a></div><div class="hero-art">KOOLZ<br>FITS<small>STREETWEAR CLUB</small></div></section>
+<section id="shop"><div class="head"><div><div class="kicker">The first drop</div><h2>SHOP THE FIT</h2></div><div class="kicker">Oversized + regular</div></div>
+<div class="products">
+<article class="product"><div class="art black"><span class="tag">OVERSIZED</span><div class="tee" style="--shirt:#111;--print:#f5f3ef"><div class="print">KF / 01</div></div></div><div class="details"><h3>Core Black Oversized</h3><p>Street essential · Sample listing</p><div class="price">₹699 <button class="add" data-name="Core Black Oversized" data-price="699">Add to bag</button></div></div></article>
+<article class="product"><div class="art cream"><span class="tag">REGULAR FIT</span><div class="tee" style="--shirt:#f2f0eb;--print:#171717"><div class="print">KOOLZ</div></div></div><div class="details"><h3>Off-White Essential</h3><p>Everyday fit · Sample listing</p><div class="price">₹549 <button class="add" data-name="Off-White Essential" data-price="549">Add to bag</button></div></div></article>
+<article class="product"><div class="art grey"><span class="tag">OVERSIZED</span><div class="tee" style="--shirt:#777873;--print:#fff"><div class="print">AFTER HOURS</div></div></div><div class="details"><h3>After Hours Grey</h3><p>Relaxed fit · Sample listing</p><div class="price">₹749 <button class="add" data-name="After Hours Grey" data-price="749">Add to bag</button></div></div></article>
+</div><p class="muted">These are demo products and prices. Replace them with confirmed POD products, sizes, photos and final prices before launch.</p></section>
+<section class="about" id="about"><div class="about-card">NOT JUST<br>A FIT.<br>A FEELING.</div><div><div class="kicker">About KoolzFits</div><h2>MAKE IT<br>YOUR OWN.</h2><p>KoolzFits is a streetwear concept built around comfort, confidence and personal style.</p></div></section>
+</main><footer><div><div class="logo">KoolzFits.</div><small>WEAR YOUR VIBE.</small></div><small>© 2026 KOOLZFITS</small></footer>
+<div class="drawer" id="drawer"><div class="panel"><div class="paneltop"><strong>YOUR BAG</strong><button class="close" id="closeCart">×</button></div><div id="items"><p class="muted">Your bag is empty.</p></div><div class="price" style="padding-top:14px">Subtotal <span id="subtotal">₹0</span></div>
+<div class="checkout"><h3>Delivery details</h3>
+<label class="field"><span>Full name</span><input id="customerName" autocomplete="name" placeholder="Your name"></label>
+<label class="field"><span>Email</span><input id="customerEmail" type="email" autocomplete="email" placeholder="you@example.com"></label>
+<label class="field"><span>Phone</span><input id="customerPhone" type="tel" autocomplete="tel" placeholder="10-digit mobile number"></label>
+<label class="field"><span>Delivery address</span><input id="customerAddress" autocomplete="street-address" placeholder="House, street, area, city, PIN"></label>
+<label class="field"><span>Size</span><select id="customerSize"><option value="">Choose size</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+<button class="pay" id="payButton">PAY SECURELY WITH RAZORPAY</button><div class="status" id="status" aria-live="polite"></div>
+<div class="notice"><b>Payment setup note:</b> This starter uses Razorpay test mode until a guardian-owned merchant account and server credentials are configured. Never put the Razorpay secret key in this page. No real payment is taken in this demo.</div>
+</div></div></div>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+const bag=[];const drawer=document.getElementById('drawer');const money=n=>'₹'+n;
+function render(){document.getElementById('count').textContent=bag.length;document.getElementById('items').innerHTML=bag.length?bag.map((x,i)=>`<div class="cartline"><span>${x.name}</span><strong>${money(x.price)} <button data-remove="${i}" style="border:0;background:none;text-decoration:underline">Remove</button></strong></div>`).join(''):'<p class="muted">Your bag is empty.</p>';document.getElementById('subtotal').textContent=money(bag.reduce((s,x)=>s+x.price,0))}
+document.querySelectorAll('.add').forEach(b=>b.onclick=()=>{bag.push({name:b.dataset.name,price:+b.dataset.price});render();drawer.classList.add('open')});
+document.getElementById('openCart').onclick=()=>drawer.classList.add('open');document.getElementById('closeCart').onclick=()=>drawer.classList.remove('open');
+drawer.onclick=e=>{if(e.target===drawer)drawer.classList.remove('open');if(e.target.dataset.remove!==undefined){bag.splice(+e.target.dataset.remove,1);render()}};
+const statusEl=document.getElementById('status'),payButton=document.getElementById('payButton');
+payButton.onclick=async()=>{
+ if(!bag.length){statusEl.textContent='Add a product to your bag first.';return}
+ const name=document.getElementById('customerName').value.trim(),email=document.getElementById('customerEmail').value.trim(),phone=document.getElementById('customerPhone').value.trim(),address=document.getElementById('customerAddress').value.trim(),size=document.getElementById('customerSize').value;
+ if(!name||!email||!/^[6-9]\d{9}$/.test(phone)||!address||!size){statusEl.textContent='Please enter valid delivery details and choose a size.';return}
+ payButton.disabled=true;statusEl.textContent='Creating secure order…';
+ try{
+  const response=await fetch('/api/create-order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:bag,customer:{name,email,phone,address,size}})});
+  if(!response.ok)throw new Error('Could not create order. Is the backend configured and running?');
+  const order=await response.json();
+  const rzp=new Razorpay({key:order.keyId,amount:order.amount,currency:order.currency,order_id:order.orderId,name:'KoolzFits',description:'KoolzFits clothing order',prefill:{name,email,contact:phone},theme:{color:'#111111'},
+   handler:async result=>{statusEl.textContent='Verifying payment…';const verify=await fetch('/api/verify-payment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...result,customer:{name,email,phone,address,size},items:bag})});const data=await verify.json();if(!verify.ok||!data.ok){statusEl.textContent='Payment verification needs attention. Contact support with your payment ID.';return}statusEl.textContent='Payment verified! Order received. Order ID: '+data.orderId;bag.length=0;render();},
+   modal:{ondismiss:()=>{statusEl.textContent='Payment cancelled. Your bag is still saved.';payButton.disabled=false;}}
+  });rzp.on('payment.failed',()=>{statusEl.textContent='Payment failed. Please try again.';payButton.disabled=false});rzp.open();
+ }catch(err){statusEl.textContent=err.message+' For now, this is a setup template, not a live checkout.';payButton.disabled=false}
+};
+render();
+</script></body></html>
